@@ -1,0 +1,14 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local storage data generated during testing
+s3_data/
+s3_test_data/
+dataset.bin
+downloaded_dataset.bin
+
+# VS Code environment settings
+.vscode/
+.pytest_cache/
+.coverage
